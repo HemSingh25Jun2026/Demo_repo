@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: demo
+    database: DEMO
+    schema: DEMO_SCHEMA
+    tables:
+      - name: my_first_dbt_model
+        identifier: MY_FIRST_DBT_MODEL
+        description: "Existing table read by dbt"
