@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: demo
+    database: DEMO
+    schema: DEMO_SCHEMA
+    tables:
+      - name: order_fact
+        identifier: ORDER_FACT
+        description: "Order details"
+      - name: dim_conf_customer
+        identifier: DIM_CONF_CUSTOMER
+        description: "Dynamic table (TARGET_LAG = 1 hour) built from SILVER.CUSTOMER_ENRICHED"
